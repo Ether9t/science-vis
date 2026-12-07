@@ -14,7 +14,7 @@ user input
     └── Planner                   writes the answer
 ```
 
-- **Agents work in turns:** each agent hands its result to the next one, and ordinary Python rules in `backend/agents/workflow.py` pick who runs next (LangGraph).
+- **Agents work in turns:** each agent hands its result to the next one, and ordinary Python rules in `backend/agents/workflow.py` pick who runs next.
 - **Computation:** the Data Analyst runs SQL and Python scripts, and every script and output file is kept in `runs/`.
 - **Charts:** the Designer writes D3 code that the browser runs on the data.
 
