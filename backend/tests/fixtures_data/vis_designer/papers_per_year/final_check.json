@@ -1,0 +1,41 @@
+{
+  "sizes": [
+    {
+      "elements": 103,
+      "svg": 1,
+      "canvas": 0,
+      "marks": 72,
+      "text": "2000\n2002\n2004\n2006\n2008\n2010\n2012\n2014\n2016\n2018\n2020\n2022\n2024\nYear\n0\n2,000\n4,000\n6,000\n8,000\n10,000\n12,000\n14,000\n16,000\nNumber of Papers\nUMN Papers Published Per Year (2000\u20132024)\n2022\u20132024 may ref",
+      "clipped": 0,
+      "examples": [],
+      "settled_ms": 750,
+      "width": 960,
+      "height": 600,
+      "exception": null,
+      "hover": {
+        "tested": 3,
+        "responded": true,
+        "responses": 3,
+        "hoverable_marks": 25,
+        "native_titles": 0
+      }
+    },
+    {
+      "elements": 103,
+      "svg": 1,
+      "canvas": 0,
+      "marks": 72,
+      "text": "2000\n2002\n2004\n2006\n2008\n2010\n2012\n2014\n2016\n2018\n2020\n2022\n2024\nYear\n0\n2,000\n4,000\n6,000\n8,000\n10,000\n12,000\n14,000\n16,000\nNumber of Papers\nUMN Papers Published Per Year (2000\u20132024)\n2022\u20132024 may ref",
+      "clipped": 0,
+      "examples": [],
+      "settled_ms": 750,
+      "width": 600,
+      "height": 420,
+      "exception": null
+    }
+  ],
+  "console_errors": [],
+  "blocked_requests": [],
+  "problems": [],
+  "ok": true
+}

@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "chart_file": "chart_v2.js",
+  "data_file": "top_fields.json",
+  "technique": "bar chart with categorical axis",
+  "why": "A bar chart is the standard, simplest form for comparing amounts across categories, and directly shows which fields have the most papers",
+  "encodings": [
+    "bar height = number of papers",
+    "bar color = ordinal position (darkest = largest)"
+  ],
+  "interactions": [
+    "hover a bar to see the exact paper count with thousands separator"
+  ],
+  "shown_on_chart": [
+    "Subtitle explains that each paper is counted once by its primary topic's field"
+  ],
+  "caveats": [
+    "Papers with multiple topics are counted only by their primary topic",
+    "This represents the top 10 fields; smaller fields are not shown"
+  ]
+}

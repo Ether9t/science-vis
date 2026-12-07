@@ -1,0 +1,1 @@
+Find the 10 fields with the most papers, counting each paper once by its primary topic's field. Save as top_fields.json with the shape {"rows": [{"field": str, "n": int}]}.

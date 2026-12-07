@@ -1,0 +1,41 @@
+{
+  "sizes": [
+    {
+      "elements": 85,
+      "svg": 1,
+      "canvas": 0,
+      "marks": 56,
+      "text": "Top 10 Research Fields at UMN by Number of Papers\nEach paper counted once by its primary topic's field\n0\n10,000\n20,000\n30,000\n40,000\n50,000\n60,000\n70,000\n80,000\n90,000\n100,000\n110,000\nNumber of Papers",
+      "clipped": 0,
+      "examples": [],
+      "settled_ms": 750,
+      "width": 960,
+      "height": 600,
+      "exception": null,
+      "hover": {
+        "tested": 3,
+        "responded": true,
+        "responses": 3,
+        "hoverable_marks": 10,
+        "native_titles": 0
+      }
+    },
+    {
+      "elements": 85,
+      "svg": 1,
+      "canvas": 0,
+      "marks": 56,
+      "text": "Top 10 Research Fields at UMN by Number of Papers\nEach paper counted once by its primary topic's field\n0\n10,000\n20,000\n30,000\n40,000\n50,000\n60,000\n70,000\n80,000\n90,000\n100,000\n110,000\nNumber of Papers",
+      "clipped": 0,
+      "examples": [],
+      "settled_ms": 750,
+      "width": 600,
+      "height": 420,
+      "exception": null
+    }
+  ],
+  "console_errors": [],
+  "blocked_requests": [],
+  "problems": [],
+  "ok": true
+}

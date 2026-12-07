@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "artifacts": [],
+  "method": [],
+  "key_findings": [],
+  "caveats": [
+    "The dataset does not contain a gender field for authors. The paper_author_affil table includes author_id, author_name, author_order, and author_position, but no gender information. Gender cannot be reliably inferred from author names per data analysis guidelines."
+  ]
+}

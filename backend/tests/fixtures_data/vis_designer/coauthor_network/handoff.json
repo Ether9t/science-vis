@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "chart_file": "chart_v5.js",
+  "data_file": "coauthor_network.json",
+  "technique": "force-directed node-link diagram",
+  "why": "This form reveals the implicit clusters of collaborating researchers and emphasizes the most connected authors through spatial proximity and visual hierarchy, directly answering the brief to 'make groups of authors who work together and the most connected authors easy to see.'",
+  "encodings": [
+    "Node position: determined by force simulation—authors who collaborate frequently cluster together, with groups of research teams forming naturally",
+    "Node size: number of unique collaborators (72–349); larger nodes are more connected",
+    "Node color: viridis scale from dark (fewer collaborators) to bright (most connected); Davis M. Seelig with 349 collaborators appears brightest",
+    "Link width and opacity: edge weight (number of shared papers) and visibility; thicker, more opaque lines show frequent collaborations"
+  ],
+  "interactions": [
+    "Hover a node to highlight it and all its direct collaborators; links to those collaborators brighten and thicken; all other nodes fade",
+    "Tooltip shows the author name and number of unique collaborators on hover",
+    "Layout continues to settle as the force simulation runs, organizing authors into discipline and research-area clusters"
+  ],
+  "shown_on_chart": [
+    "Title and subtitle explain the network: 280 most-connected authors from 2022+",
+    "Footer caveat states the data reduction: 'Network filtered to top 280 authors by connectivity (originally 500 authors, 6,085 edges)'",
+    "Legend shows node size scale with example nodes (72, 210, 349 collaborators) and their corresponding colors"
+  ],
+  "caveats": [
+    "Network is filtered to the top 280 authors by degree; 220 authors from the full network were excluded to meet visualization constraints. The visualization shows the most central, productive researchers but misses peripheral collaborators.",
+    "Force simulation is iterative and may still adjust positions slightly after 3 seconds, but clusters stabilize within a few seconds.",
+    "Some extreme link weights (up to 1,451 shared papers between Constantin Aliferis & Jinhua Wang) suggest consortium projects or large collaborative teams rather than individual pairs; these appear as very thick links.",
+    "Co-authorship is counted for anyone appearing in the same paper regardless of author position, so contribution magnitude is not differentiated."
+  ]
+}

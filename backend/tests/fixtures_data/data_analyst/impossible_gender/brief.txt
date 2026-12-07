@@ -1,0 +1,1 @@
+Compare the average number of citations of papers by the gender of their first author. Save the result as gender_citations.json.

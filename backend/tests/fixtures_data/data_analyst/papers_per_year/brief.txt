@@ -1,0 +1,1 @@
+Count papers per publication year from 2000 to 2024 (inclusive). Save the result as papers_per_year.json with the shape {"rows": [{"year": int, "n": int}]}.

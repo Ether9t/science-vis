@@ -1,0 +1,1 @@
+Build a citation network among UMN papers whose primary topic is in the field 'Computer Science', published in 2015 or later. Nodes are papers; a link means the source paper cites the target paper. Save as citation_network.json with the shape {"nodes": [{"id", "label", ...}], "links": [{"source", "target"}]}.

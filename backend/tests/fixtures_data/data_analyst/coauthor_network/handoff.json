@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "artifacts": [
+    {
+      "name": "coauthor_network.json",
+      "description": "Co-authorship network of UMN-affiliated authors from papers published in 2022 or later. Nodes represent authors; links represent co-authored papers weighted by collaboration frequency. Filtered to 280 most-connected authors to stay within visualization constraints.",
+      "shape": {
+        "nodes": [
+          {
+            "id": "author_id_string",
+            "label": "Author Name",
+            "size": "number_of_unique_collaborators"
+          }
+        ],
+        "links": [
+          {
+            "source": "author_id_1",
+            "target": "author_id_2",
+            "weight": "number_of_shared_papers"
+          }
+        ]
+      },
+      "size": "280 nodes, 2,859 links"
+    }
+  ],
+  "method": [
+    "Filtered papers to year >= 2022 and UMN-affiliated authors (is_focal_inst = true) with non-null author_id",
+    "Selected authors with at least 2 papers to focus on productive researchers (16,453 authors across 102,531 unique co-authorship pairs)",
+    "Generated all co-authorship pairs within each paper; counted shared papers as link weights",
+    "Initial full network had 500 nodes and 6,085 edges",
+    "Reduced to top 280 authors by degree (number of unique collaborators) to meet 3,000 edge constraint: yields exactly 2,859 edges",
+    "Removed 191 self-loops from initial network"
+  ],
+  "key_findings": [
+    "Top collaborator Davis M. Seelig has worked with 349 unique colleagues in 2022+, with average author in filtered network collaborating with 103 others",
+    "Most prolific collaboration pair (Constantin Aliferis & Jinhua Wang) shares 1,451 papers, suggesting either highly productive research teams or large consortium projects",
+    "Median edge weight is 3 papers; most pairs collaborate on 1-3 papers, but average is 72 due to a few extremely productive partnerships"
+  ],
+  "caveats": [
+    "Network reduced from initial 500 nodes and 6,085 edges to 280 nodes and 2,859 edges to meet visualization limit; filtering by degree preserves most central, well-connected authors",
+    "Filter excluded 32,164 authors with fewer than 2 papers in 2022+, focusing on productive researchers only",
+    "Extreme link weights (up to 1,451) suggest potential data aggregation or consortium projects rather than individual collaborations",
+    "Co-authorship pairs counted as anyone appearing in same paper regardless of author position or contribution magnitude",
+    "Data current as of 2026-12-04; includes papers published through 2027"
+  ]
+}

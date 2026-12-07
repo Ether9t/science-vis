@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "artifacts": [
+    {
+      "name": "top_fields.json",
+      "description": "Top 10 fields with the most papers, counted once per paper by its primary topic's field",
+      "shape": "{\"rows\": [{\"field\": str, \"n\": int}]}",
+      "size": "10 rows"
+    }
+  ],
+  "method": [
+    "Queried paper_topics table filtering for is_primary = true",
+    "Grouped by field and counted distinct paper_id",
+    "Sorted by count descending and limited to top 10"
+  ],
+  "key_findings": [
+    "Medicine is the dominant field with 110,998 papers (35.9% of top 10)",
+    "Social Sciences is second with 34,621 papers (11.2%)",
+    "Top 10 fields account for 309,412 papers total"
+  ],
+  "caveats": [
+    "Each paper counted exactly once using its primary topic's field",
+    "Some papers may have multiple topics, but only the primary one is counted here",
+    "Counts are from the paper_topics table which covers papers in the UMN dataset"
+  ]
+}

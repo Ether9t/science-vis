@@ -1,0 +1,41 @@
+{
+  "sizes": [
+    {
+      "elements": 508,
+      "svg": 1,
+      "canvas": 0,
+      "marks": 488,
+      "text": "UMN CS Papers Citation Network (2015+, 100+ citations each)\n329 papers, 159 internal citations. Filtered to papers with 100+ citations.\nNode size = citation count |\nColor = year (\n2015\n2026)",
+      "clipped": 0,
+      "examples": [],
+      "settled_ms": null,
+      "width": 960,
+      "height": 600,
+      "exception": null,
+      "hover": {
+        "tested": 3,
+        "responded": true,
+        "responses": 3,
+        "hoverable_marks": 329,
+        "native_titles": 0
+      }
+    },
+    {
+      "elements": 508,
+      "svg": 1,
+      "canvas": 0,
+      "marks": 488,
+      "text": "UMN CS Papers Citation Network (2015+, 100+ citations each)\n329 papers, 159 internal citations. Filtered to papers with 100+ citations.\nNode size = citation count |\nColor = year (\n2015\n2026)",
+      "clipped": 0,
+      "examples": [],
+      "settled_ms": null,
+      "width": 600,
+      "height": 420,
+      "exception": null
+    }
+  ],
+  "console_errors": [],
+  "blocked_requests": [],
+  "problems": [],
+  "ok": true
+}

@@ -1,0 +1,24 @@
+{
+  "status": "ok",
+  "chart_file": "chart_v1.js",
+  "data_file": "papers_per_year.json",
+  "technique": "line chart with circles for data points",
+  "why": "A line chart is the standard form for showing trends over time; it clearly reveals the steady growth from 2000 to 2021, the peak, and the recent decline",
+  "encodings": [
+    "x-axis: publication year (2000–2024)",
+    "y-axis: count of papers (0–17,907)",
+    "line and circle positions: trend over time",
+    "circle size increases on hover to highlight interaction"
+  ],
+  "interactions": [
+    "hover a data point to see the exact year and paper count",
+    "circle enlarges and becomes fully opaque on hover"
+  ],
+  "shown_on_chart": [
+    "Subtitle notes that 2022–2024 may reflect publication delays and incomplete data collection"
+  ],
+  "caveats": [
+    "Recent years (2022–2024) show decreases likely due to publication lag and incomplete data as of the collection date",
+    "Total of 272,771 papers across the 25-year period; peak year was 2021 with 17,907 papers"
+  ]
+}

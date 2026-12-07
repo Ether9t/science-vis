@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "chart_file": "chart_v4.js",
+  "data_file": "citation_network.json",
+  "technique": "force-directed node-link diagram",
+  "why": "Force-directed layout reveals natural citation clusters and influence patterns among UMN CS papers, showing both direct citations and the overall structure of academic influence in the filtered network.",
+  "encodings": [
+    "Node size = paper citation count (3–16px for 100–6,725 citations)",
+    "Node color = publication year (light gray for 2015, dark blue for 2026)",
+    "Links = citation relationships (source cites target)"
+  ],
+  "interactions": [
+    "Hover a node to see its full title, publication year, and citation count",
+    "Hovering highlights all papers that cite or are cited by the hovered paper",
+    "Connected links brighten; unconnected papers fade to emphasize the local citation context"
+  ],
+  "shown_on_chart": [
+    "Network is filtered to papers with 100+ citations (329 papers, 159 internal citations)",
+    "Links represent internal citations only within this high-impact subset"
+  ],
+  "caveats": [
+    "The network shows only papers with 100+ citations; the full CS dataset at UMN contains 6,143 papers and 5,832 citations but would exceed practical visualization limits",
+    "Links represent internal citations only; papers may cite works outside this dataset",
+    "Force-directed layout is organic and responsive to the data structure but can appear different on each load due to the stochastic nature of the simulation"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "sizes": [
+    {
+      "elements": 3152,
+      "svg": 1,
+      "canvas": 0,
+      "marks": 3139,
+      "text": "Node size = collaborators:\n72\n210\n349\nUMN Co-authorship Network (2022+)\n280 most-connected authors; positions show research clusters\nNetwork filtered to top 280 authors by connectivity (originally 500",
+      "clipped": 0,
+      "examples": [],
+      "settled_ms": null,
+      "width": 960,
+      "height": 600,
+      "exception": null,
+      "hover": {
+        "tested": 3,
+        "responded": true,
+        "responses": 1,
+        "hoverable_marks": 280,
+        "native_titles": 0
+      }
+    },
+    {
+      "elements": 3152,
+      "svg": 1,
+      "canvas": 0,
+      "marks": 3139,
+      "text": "Node size = collaborators:\n72\n210\n349\nUMN Co-authorship Network (2022+)\n280 most-connected authors; positions show research clusters\nNetwork filtered to top 280 authors by connectivity (originally 500",
+      "clipped": 0,
+      "examples": [],
+      "settled_ms": null,
+      "width": 600,
+      "height": 420,
+      "exception": null
+    }
+  ],
+  "console_errors": [],
+  "blocked_requests": [],
+  "problems": [],
+  "ok": true
+}

@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "field": "Medicine",
+      "n": 110998
+    },
+    {
+      "field": "Social Sciences",
+      "n": 34621
+    },
+    {
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "n": 33761
+    },
+    {
+      "field": "Engineering",
+      "n": 25403
+    },
+    {
+      "field": "Agricultural and Biological Sciences",
+      "n": 23688
+    },
+    {
+      "field": "Physics and Astronomy",
+      "n": 22251
+    },
+    {
+      "field": "Psychology",
+      "n": 16425
+    },
+    {
+      "field": "Computer Science",
+      "n": 14765
+    },
+    {
+      "field": "Environmental Science",
+      "n": 13768
+    },
+    {
+      "field": "Neuroscience",
+      "n": 13732
+    }
+  ]
+}

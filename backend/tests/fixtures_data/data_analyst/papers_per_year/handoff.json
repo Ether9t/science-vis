@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "artifacts": [
+    {
+      "name": "papers_per_year.json",
+      "description": "Count of papers per publication year from 2000 to 2024 (inclusive)",
+      "shape": "{\"rows\": [{\"year\": int, \"n\": int}]}",
+      "size": "25 rows"
+    }
+  ],
+  "method": [
+    "Filtered papers table for years 2000-2024 inclusive",
+    "Grouped by year and counted papers",
+    "Ordered by year ascending",
+    "Converted to required JSON format with year as int and n as count"
+  ],
+  "key_findings": [
+    "Total of 272,771 papers published from 2000 to 2024",
+    "Peak year was 2021 with 17,907 papers",
+    "Steady increase from 2000 (5,203) to 2021, with slight decreases in 2022-2024"
+  ],
+  "caveats": [
+    "Years 2022-2024 show decreases likely due to publication delays and lag in data collection",
+    "Data is current as of 2026-12-04, so 2024 data may still be incomplete for papers with later publication dates"
+  ]
+}

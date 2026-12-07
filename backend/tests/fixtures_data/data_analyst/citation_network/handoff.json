@@ -1,0 +1,27 @@
+{
+  "status": "ok",
+  "artifacts": [
+    {
+      "name": "citation_network.json",
+      "description": "Citation network of Computer Science papers from UMN published 2015 or later. Nodes represent papers; links represent citations (source cites target). To manage the network size within visualization limits, only papers with 100+ citations are included.",
+      "shape": "{\"nodes\": [{\"id\", \"label\", \"year\", \"citations\"}], \"links\": [{\"source\", \"target\"}]}",
+      "size": "329 nodes, 159 links"
+    }
+  ],
+  "method": [
+    "Filtered papers to Computer Science field with is_primary=true and year >= 2015 (6,143 papers)",
+    "Applied citation threshold: papers with cited_by_count >= 100 to reduce network size from 5,832 to 159 links while keeping high-impact papers (329 papers)",
+    "Built citation network where links represent paper_references relationships: source paper cites target paper",
+    "Verified all 159 links are internal (both endpoints are in the node set)"
+  ],
+  "key_findings": [
+    "329 highly-cited Computer Science papers published 2015+ at UMN with 100+ citations each",
+    "159 internal citations within this subnetwork",
+    "Citation counts range from 100 to 6,725 (MovieLens Datasets paper from 2015)"
+  ],
+  "caveats": [
+    "Network is filtered to papers with 100+ citations to stay within visualization limits (3,000 links max). Full network would have 5,832 internal citations but 6,143 papers, exceeding practical visualization size.",
+    "Links represent internal citations only—papers may cite works outside this dataset, which are not included as nodes.",
+    "Paper titles are truncated in the data for some entries."
+  ]
+}
